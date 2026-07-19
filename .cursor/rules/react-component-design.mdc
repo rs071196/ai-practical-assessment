@@ -1,0 +1,11 @@
+---
+description: Rules for building clean React components with custom layout flows and tailwind styling
+globs: frontend/src/**/*
+---
+- **State & Data Interaction**:
+  - Keep components modular. Separate UI layout structures from raw `fetch`/`axios` API requests by using dedicated service modules or clean hooks.
+  - Gracefully handle application loading states and render explicit, readable error text whenever the backend returns a 400 or 500 error code.
+
+- **Styling Standards**:
+  - Utilize semantic Tailwind CSS utility classes exclusively for layout presentation.
+  - Implement distinctive, accessible color treatments for structural badge states (e.g., Open = Blue, In Progress = Purple, Resolved = Green, Cancelled/Closed = Gray).
