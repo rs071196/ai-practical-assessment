@@ -40,6 +40,7 @@ The backend utilizes an Express routing cluster hooked directly into PostgreSQL 
 | `reflection.md` | Post-implementation reflection and learnings |
 | `pr-description.md` | Pull request summary and test plan |
 | `tool-workflow.md` | Cursor IDE phased workflow and verification steps |
+| `ai-prompts/history/` | Prompt history grouped by activity (accepted/changed/rejected) |
 | `spec.md` | System specification reference |
 | `README.md` | Setup and usage guide |
 
